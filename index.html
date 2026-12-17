@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f2f7ff">
+    <title>Big Brains — Math practice, made fun</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+      <symbol id="pink-bear" viewBox="0 0 100 160">
+        <ellipse cx="22" cy="111" rx="12" ry="25" transform="rotate(35 22 111)" fill="#ed9ec4"/>
+        <ellipse cx="78" cy="111" rx="12" ry="25" transform="rotate(-35 78 111)" fill="#ed9ec4"/>
+        <ellipse cx="50" cy="113" rx="31" ry="36" fill="#f4b4d2"/>
+        <ellipse cx="50" cy="117" rx="18" ry="22" fill="#ffe5ef"/>
+        <ellipse cx="33" cy="145" rx="16" ry="11" fill="#ed9ec4"/>
+        <ellipse cx="67" cy="145" rx="16" ry="11" fill="#ed9ec4"/>
+        <ellipse cx="33" cy="146" rx="8" ry="5" fill="#f9cde0"/>
+        <ellipse cx="67" cy="146" rx="8" ry="5" fill="#f9cde0"/>
+        <circle cx="23" cy="27" r="15" fill="#ed9ec4"/>
+        <circle cx="77" cy="27" r="15" fill="#ed9ec4"/>
+        <circle cx="23" cy="27" r="8" fill="#f9cde0"/>
+        <circle cx="77" cy="27" r="8" fill="#f9cde0"/>
+        <ellipse cx="50" cy="57" rx="40" ry="37" fill="#f4b4d2"/>
+        <ellipse cx="50" cy="68" rx="19" ry="14" fill="#ffe5ef"/>
+        <circle cx="36" cy="52" r="3" fill="#58466a"/>
+        <circle cx="64" cy="52" r="3" fill="#58466a"/>
+        <ellipse cx="27" cy="63" rx="6" ry="3" fill="#eb8fb8"/>
+        <ellipse cx="73" cy="63" rx="6" ry="3" fill="#eb8fb8"/>
+        <path d="M46 64 Q50 60 54 64 Q53 68 50 68 Q47 68 46 64Z" fill="#80516d"/>
+        <path d="M50 68v3m-6 2q6 7 12 0" fill="none" stroke="#80516d" stroke-width="2" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="thumbs-up-person" viewBox="0 0 100 160">
+        <path d="M29 119h29l3 25H48l-4-15-4 15H27z" fill="#3c5a9a"/>
+        <path d="M27 142h13v9H23q-2-6 4-9zm21 0h13q6 3 4 9H48z" fill="#35456e"/>
+        <path d="M25 67q-9 4-12 22L8 110q-1 6 5 7 5 1 7-5l7-21z" fill="#8a7bce"/>
+        <circle cx="13" cy="116" r="6" fill="#dca47e"/>
+        <path d="M59 68q9 2 14 12l8-18 10 5-10 27q-3 8-11 5L58 90z" fill="#8a7bce"/>
+        <path d="M80 66l-3-11q-1-4 2-7l1-16q0-5 4-5t4 5l-1 12h7q5 0 5 5l-2 11q-1 4-5 6z" fill="#e7b18b"/>
+        <path d="M89 50h8m-8 5h7" fill="none" stroke="#cf9573" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M25 69q18-10 35 0l5 52H21z" fill="#aa9ce5"/>
+        <path d="M37 62h13v10q-6 6-13 0z" fill="#dca47e"/>
+        <ellipse cx="43" cy="39" rx="21" ry="25" fill="#e7b18b"/>
+        <path d="M22 40q-4-27 20-29 23-1 23 25l-5 6-2-14q-10 4-22-4-4 9-14 10z" fill="#57426d"/>
+        <circle cx="36" cy="40" r="2" fill="#513d57"/>
+        <circle cx="51" cy="40" r="2" fill="#513d57"/>
+        <path d="M38 50q5 5 10 0" fill="none" stroke="#925e60" stroke-width="2" stroke-linecap="round"/>
+        <path d="M37 86l5 5 8-10" fill="none" stroke="#f8f6ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+    </svg>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Big Brains home">
+          <span class="brand-mark" aria-hidden="true">✳</span>
+          <span>big brains<span class="brand-period">.</span></span>
+        </a>
+        <div class="topbar-right"><span class="topbar-sparkle">✦</span> A little practice goes a long way</div>
+      </header>
+
+      <main>
+        <section class="intro">
+          <div class="intro-copy">
+            <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR PRACTICE SPACE</div>
+            <h1>Big brains grow with<br><em>big mindsets.</em></h1>
+            <p>Pick your practice, take your time, and see just how much you can do.</p>
+            <div class="intro-note"><span>✦</span> A little better, every day.</div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="art-spark art-spark-one">✳</div>
+            <div class="art-spark art-spark-two">✦</div>
+            <div class="art-orbit orbit-one"></div>
+            <div class="art-orbit orbit-two"></div>
+            <div class="art-card art-card-back"><span>×</span><small>YOU GOT THIS</small></div>
+            <div class="art-card art-card-front">
+              <span class="art-card-label">PRACTICE MAKES PROGRESS</span>
+              <div class="art-equation">2 + 2 <span>=</span> <b>4</b></div>
+              <div class="art-card-bottom"><span>nice work!</span><strong>✓</strong></div>
+            </div>
+            <div class="art-sticker">★</div>
+            <svg class="hero-bear" aria-hidden="true"><use href="#pink-bear"></use></svg>
+            <svg class="hero-person" aria-hidden="true"><use href="#thumbs-up-person"></use></svg>
+          </div>
+        </section>
+
+        <section class="practice-layout" aria-label="Math practice">
+          <aside class="settings-card">
+            <div class="card-heading">
+              <div><div class="section-kicker">MAKE IT YOURS</div><h2>Set up practice</h2></div>
+              <svg class="settings-person" aria-hidden="true"><use href="#thumbs-up-person"></use></svg>
+            </div>
+            <p class="settings-description">A fresh set of problems, just for you.</p>
+
+            <fieldset class="grade-field">
+              <legend>Choose your grade</legend>
+              <div class="grade-options">
+                <label><input type="radio" name="grade" value="3"><span><b>3rd</b><small>GRADE</small></span></label>
+                <label><input type="radio" name="grade" value="4" checked><span><b>4th</b><small>GRADE</small></span></label>
+                <label><input type="radio" name="grade" value="5"><span><b>5th</b><small>GRADE</small></span></label>
+                <label><input type="radio" name="grade" value="6"><span><b>6th</b><small>GRADE</small></span></label>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label for="topic">Pick a topic</label>
+              <div class="select-wrap"><select id="topic">
+                <option value="mixed">A little bit of everything</option>
+                <option value="addition">Addition</option>
+                <option value="subtraction">Subtraction</option>
+                <option value="multiplication">Multiplication</option>
+                <option value="division">Division</option>
+                <option value="fractions">Fractions</option>
+              </select></div>
+            </div>
+            <div class="field">
+              <label for="count">Number of problems</label>
+              <div class="select-wrap"><select id="count">
+                <option value="6">6 problems</option>
+                <option value="10">10 problems</option>
+                <option value="12">12 problems</option>
+              </select></div>
+            </div>
+            <button type="button" class="button button-dark" id="generate">Make my practice <span>↗</span></button>
+            <div class="settings-footer"><svg class="footer-bear" aria-hidden="true"><use href="#pink-bear"></use></svg> Made for curious minds.</div>
+          </aside>
+
+          <section class="worksheet-card" aria-labelledby="worksheet-title">
+            <div class="worksheet-top">
+              <div>
+                <div class="section-kicker"><span class="live-dot"></span> LET'S DO THIS</div>
+                <h2 id="worksheet-title">Your practice problems<span>.</span></h2>
+                <p id="worksheet-description">Take them one at a time. You've got this!</p>
+              </div>
+              <div class="worksheet-badge" aria-hidden="true"><svg class="worksheet-bear"><use href="#pink-bear"></use></svg></div>
+            </div>
+            <div class="worksheet-meta">
+              <div class="meta-tags"><span id="grade-tag">4TH GRADE</span><span id="topic-tag">MIXED PRACTICE</span></div>
+              <div class="progress-label"><span id="progress-text">0 of 6 answered</span><span class="progress-track"><span id="progress-bar"></span></span></div>
+            </div>
+            <div id="problems" class="problems"></div>
+            <div class="worksheet-actions">
+              <button type="button" class="button button-primary" id="check">Check my answers <span>→</span></button>
+              <button type="button" class="button button-text" id="reveal">Show answers</button>
+              <div class="result-message" id="result" role="status" aria-live="polite"></div>
+            </div>
+          </section>
+        </section>
+        <div class="bottom-note"><span>✳</span> EVERY PROBLEM IS A CHANCE TO GROW <span>✳</span></div>
+      </main>
+      <footer><span>big brains<span class="brand-period">.</span></span><span>Made for growing minds & bright ideas. ✦</span></footer>
+    </div>
+  </body>
+</html>
